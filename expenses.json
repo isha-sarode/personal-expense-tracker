@@ -1,0 +1,30 @@
+[
+    {
+        "amount": 2000.0,
+        "category": "birthday",
+        "date": "2025-06-07",
+        "description": "\"gave the birthday party to friends\"",
+        "week": 23
+    },
+    {
+        "amount": 3000.0,
+        "category": "personal ",
+        "date": "2025-10-15",
+        "description": "shopping ,salon .",
+        "week": 42
+    },
+    {
+        "amount": 1200.0,
+        "category": "purchasing",
+        "date": "2025-09-12",
+        "description": "books and notebook",
+        "week": 37
+    },
+    {
+        "amount": 100.0,
+        "category": "on shop",
+        "date": "2025-09-24",
+        "description": "buying a hand bracelet",
+        "week": 39
+    }
+]
